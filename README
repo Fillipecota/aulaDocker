@@ -1,0 +1,28 @@
+ docker ps
+ ---------
+ docker ps -a
+ ---------
+ docker stop
+ -----------
+ docker kill
+ -----------
+ docker start
+ -----------
+ docker rm
+ -----------
+ docker run -it 
+ -----------
+ docker rm -f
+ -----------
+ docker logs
+ -----------
+ docker rename
+ -----------
+ docker run -d -p 3000:3000 
+ -----------
+ clear
+ -----------
+ docker image ls
+ -----------
+ docker build .
+ -----------
